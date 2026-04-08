@@ -1,0 +1,7 @@
+base   camp
+author falk-m
+email  info@falk-m.de
+date   2025-05-23
+name   ChaosCamp Plugin
+desc   chaos extension
+url    https://falk-m.de

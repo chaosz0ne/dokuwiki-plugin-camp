@@ -1,0 +1,257 @@
+*,
+*:before,
+*:after {
+  box-sizing: border-box;
+}
+
+body,
+html {
+  margin: 0;
+  padding: 0;
+  font-family: "Arial", sans-serif;
+}
+
+:root {
+  --green: #116530;
+  --blue-green: #21b6a8;
+  --neon-green: #a3ebb1;
+  --kelly-green: #18a558;
+  --lime-gree: #76b947;
+  --spearmint: #94C973;
+  --seafoam-green: #2F5233;
+  --choas-red: #c30000;
+}
+
+
+body {
+  font-size: 1.4rem;
+}
+
+.nav {
+  height: 100vh;
+  height: 100dvh;
+  left: 0;
+  position: fixed;
+  top: 0;
+  width: 25vh;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.nav li {
+  flex-grow: 1;
+}
+
+.nav a {
+  background-color: #2a3237;
+  display: block;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  flex-grow: 0;
+  flex-shrink: 0;
+  color: #fff;
+  text-decoration: none;
+}
+
+.nav li:where(:nth-child(odd)) a {
+  background-color: #282c30;
+}
+
+.nav img {
+  height: 10vh;
+  height: 10dvh;
+}
+
+.nav span {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: clamp(1vh, 1.6rem, 3vh);
+}
+
+.nav a:hover,
+.nav .active a {
+  background-color: var(--choas-red, #c30000);
+  transform: scale(1.1) rotate(-1deg);
+}
+
+.nav-li-links a:hover,
+.nav-li-links.active a {
+  background-color: var(--green, #2173c0);
+}
+
+.nav-li-location a:hover,
+.nav-li-location.active a {
+  background-color: var(--seafoam-green, #013f91);
+}
+
+.nav-li-chaos a:hover,
+.nav-li-chaos.active a {
+  background-color: #c30000;
+}
+
+main, footer {
+  margin-left: 25vh;
+}
+
+@media (orientation: portrait) {
+  .nav {
+    height: 25vw;
+    width: 100%;
+    left: 0;
+    position: fixed;
+    top: 0;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: row;
+  }
+
+  .nav img {
+    height: 10vw;
+  }
+
+  .nav span {
+    font-size: clamp(1vw, 1.6rem, 3vw);
+  }
+
+  main, footer {
+    margin-left: 0;
+  }
+
+   main {
+    margin-top: 25vw;
+  }
+}
+
+img {
+  max-width: 100%;
+}
+
+
+h1 {
+  font-size: clamp(1rem, 0.1163rem + 3.7209vw, 3rem);
+}
+
+.teaser {
+  text-align: center;
+  background-color: var(--kelly-green, #2e8bc0);
+  color: #fff;
+  padding: 2rem;
+}
+
+.teaser-2 {
+  background-color: var(--neon-green, #b1d4e0);
+  color: #0c2d48;
+  padding-block: min(2rem, 4vw);
+  text-align: center;
+  font-weight: bold;
+  font-size: clamp(1rem, 0.5581rem + 1.8605vw, 2rem);
+
+}
+
+.max-width {
+  max-width: 120rem;
+}
+
+.container {
+  padding: min(4rem, 8vw)
+}
+
+.map-teaser {
+  height: 40vh;
+  background-image: url('map4.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.links-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+}
+
+.links-list a {
+  --_background-color: var(--btn-background-color, var(--kelly-green, #145da0));
+
+  display: block;
+  height: 100%;
+  text-align: center;
+  text-decoration: none;
+  color: #fff;
+  background-color: var(--_background-color) ;
+  padding: min(1rem, 2vw);
+}
+
+.links-list a:hover {
+  background-color: var(--green, #0c2d48);
+  transform: rotate(-1deg);
+}
+
+.btn-primary {
+  --btn-background-color: var(--choas-red);
+}
+
+.btn {
+  display: inline-block;
+  text-align: center;
+  text-decoration: none;
+  color: #fff;
+  background-color: var(--kelly-green, #145da0);
+  padding: min(1rem, 2vw);
+}
+
+
+.btn:hover {
+  background-color: var(--green, #0c2d48);
+}
+
+.mt-4 {
+  margin-top: 1rem;
+}
+
+.caoszone-row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.caoszone-row > div {
+  flex: 1 1 60%;
+  min-width: min(20rem, 100%);
+  padding: min(1rem, 2vw);
+}
+
+.caoszone-row > div:nth-child(2n) {
+  flex: 1 1 40%;
+}
+
+#chaoszone {
+  background-color: var(--neon-green, #b1d4e0);
+  overflow-wrap: anywhere;
+}
+
+footer {
+  padding: min(1rem, 2vw);
+  text-align: right;
+}
+
+
+.languages {
+  float: right;
+  margin-right: 1rem;
+  margin-top: 1rem;
+}
+
+.pt-0 {
+  padding-top: 0;
+}
